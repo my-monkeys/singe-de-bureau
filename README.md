@@ -83,16 +83,16 @@ That's it — he has no window, he just lives on the desktop.
 
 ## He isn't an only child
 
-Two other free, open-source things from [My-Monkey](https://my-monkey.fr) — no
-accounts there either:
+Other things from [My-Monkey](https://my-monkey.fr):
 
 - 🎙️ **[OpenSuperWhisper](https://opensuperwhisper.com)** — speak, it types.
   Voice dictation in any app on your Mac, with four transcription engines (three
   of them entirely on-device). No subscription.
   ([source](https://github.com/my-monkeys/OpenSuperWhisper))
-- 📊 **[Claude Monitor](https://github.com/my-monkeys/claude-monitor)** — a
-  menu-bar app that counts your Claude Code instances and MCP servers, and kills
-  a runaway swarm before it takes the whole Mac down.
+- ⏱️ **[Monkey Claude Usage](https://github.com/my-monkeys/monkey-claude-usage)** — every Claude account you own, metered in the macOS menu bar: session, weekly and per-model limits, with a countdown once one is spent.
+- 🔋 **[Monkey Battery](https://github.com/my-monkeys/monkey-battery)** — how long your Mac really has left, next to the battery icon once you drop below 10 %. Two minutes before it sleeps, a red panel and an alarm you can't miss.
+- 🌍 **[GeoDaily](https://geodaily.eu)** — a daily geography quiz in the browser, with practice modes for every continent and leaderboards to play with friends.
+- 📊 **[Glance](https://glance-analytics.com)** — your Umami and Plausible analytics in one app: every site on one screen, live visitors, charts that read at a glance. iOS, Android, macOS and Windows. ([source](https://github.com/my-monkeys/glance))
 
 ## Credits
 
